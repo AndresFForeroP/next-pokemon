@@ -1,4 +1,4 @@
-import { IoBrowsersOutline, IoCalculator, IoFootball, IoLogoReact } from 'react-icons/io5';
+import { IoBrowsersOutline, IoCalculator, IoFootball, IoHeadsetOutline, IoLogoReact, IoStar } from 'react-icons/io5';
 import Image from 'next/image';
 import { SidebarMenuItem } from './SidebarMenuItem';
 
@@ -20,6 +20,12 @@ const menuItems = [
         icon: <IoFootball size={25}></IoFootball>,
         title: "Pokemones",
         subtitle: "Generacion Estatica"
+    },
+    {
+        path: "/dashboard/favorites",
+        icon: <IoHeadsetOutline size={25}/>,
+        title: "Favoritos",
+        subtitle: "Global state"
     }
 
 ]

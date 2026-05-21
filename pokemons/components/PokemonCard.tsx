@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { SimplePokemon } from '../interfaces/simple-pokemon'
-import { IoHeart,} from 'react-icons/io5'
+import { IoHeart, IoHeartOutline,} from 'react-icons/io5'
 
 interface Props{
     pokemon: SimplePokemon
@@ -26,11 +26,11 @@ export const PokemonCard = ({pokemon} : Props) => {
             <div className="border-b">
                 <Link href="/dashboard/main" className="px-4 py-4 hover:bg-gray-100 flex">
                     <div className="text-red-600 ml-0">
-                        <IoHeart size={30}/>
+                        <IoHeartOutline size={30}/>
                     </div>
                     <div className="m-auto">
                         <p className="text-sm font-medium text-gray-800 leading-none text-center">
-                            10
+                            Favoritos
                         </p>
                         <p className="text-xs text-gray-500 text-center">Puntos de vida</p>
                     </div>

@@ -1,6 +1,11 @@
 import { PokemonGrid, Pokemonsresponsive, SimplePokemon } from "@/pokemons";
 import { cacheLife } from "next/cache";
-import Image from 'next/image';
+
+
+export const metadata = {
+ title: '151 Pokemons',
+ description: '151 Pokemons',
+};
 
 const getPokemons = async( limit= 20, offset = 0 ):Promise<SimplePokemon[]> => {
     const data:Pokemonsresponsive = await fetch(`https://pokeapi.co/api/v2/pokemon?limit=${limit}&offset=${offset}`)
